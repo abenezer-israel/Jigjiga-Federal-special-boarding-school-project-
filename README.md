@@ -114,7 +114,7 @@ Built as a frontend web development project with a focus on creating a realistic
 
 📄 License
 
-This project is available for educational and portfolio purposes.
+  This project is available for educational porpouse
 
 ---
 
