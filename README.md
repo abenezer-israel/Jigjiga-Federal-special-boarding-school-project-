@@ -1,123 +1,20 @@
-# 🏫 Jigjiga Federal Special Boarding School
+# Jigjiga Federal Special Boarding School – Website
 
-«A modern, responsive school website designed to present the academic environment, boarding experience, student life, and activities of Jigjiga Federal Special Boarding School.»
+Open `index.html` in a browser, or upload the whole folder to any web host.
 
-✨ Overview
+```
+index.html      page structure
+css/style.css   all colors and responsive layout (colors are variables at the top of the file)
+js/main.js      menu, search, dark mode, forms, news, gallery, staff portal
+images/         photos and logos
+```
 
-This project is a modern school website built to provide students, parents, teachers, and visitors with an easy way to explore the school's environment and activities.
-
-The website focuses on clean design, responsive layouts, smooth navigation, and interactive features while keeping the interface simple and accessible.
-
-🚀 Features
-
-- 📱 Fully Responsive — Works across phones, tablets, and desktops
-- 🏫 School Overview — Introduction and key areas of the school
-- 📚 Academics — Information about academic programs
-- 🛏️ Boarding Life — Highlights of the boarding experience
-- 👨‍🎓 Student Life — Activities, community, and student experiences
-- 🤖 STEM & Innovation — Technology and innovation section
-- 📝 Admissions — Admission information and guidance
-- 📰 News & Events — School announcements and events
-- 🖼️ Gallery — Campus and school-life showcase
-- 🏆 Achievements — Highlights and accomplishments
-- 🔐 Owner/Admin Portal — Manage website news and announcements
-- 💾 Local Storage — Stores demo news data directly in the browser
-- 🎨 Modern UI — Clean layout with smooth interactions and animations
-
-🛠️ Built With
-
-Technology| Purpose
-HTML5| Website structure
-CSS3| Styling, animations & responsive design
-JavaScript| Interactivity & dynamic features
-LocalStorage| Demo news management
-
-📂 Project Structure
-
-jigjiga-school-website/
-│
-
-├── index.html
-
-├── admin.html
-
-├── css/
-│   └── style.css
-
-├── js/
-│   └── script.js
-
-├── images/
-│   └── ...
-└── README.md
-
-🔐 Admin News Management
-
-The project includes a simple Owner/Admin interface that demonstrates how school administrators could manage website announcements.
-
-Administrators can:
-
-- Create news posts
-- Publish announcements
-- Organize posts by category
-- Delete posts
-- View published content
-
-«Note: The current admin system is a frontend prototype using browser LocalStorage. It is not intended for production authentication or sensitive information.»
-
-📱 Responsive Design
-
-The website is designed to adapt to different screen sizes:
-
-Desktop → Tablet → Mobile
-
-The goal is to provide a consistent experience regardless of the device being used.
-
-🎯 Project Goals
-
-This project was created to practise and demonstrate real-world frontend development skills, including:
-
-- Responsive web design
-- UI/UX principles
-- JavaScript functionality
-- Component-style page organization
-- Admin interfaces
-- Browser storage
-- Building a complete website from concept to implementation
-
-🔮 Future Improvements
-
-Possible future versions could include:
-
-- 🔐 Secure authentication
-- 🗄️ Real database integration
-- 📰 Edit existing news posts
-- 📸 Image uploads
-- 📅 Events calendar
-- 📢 School announcements
-- 📝 Online admission applications
-- 👨‍🏫 Teacher portal
-- 🎓 Student portal
-- 📊 Admin dashboard and analytics
-- ☁️ Cloud deployment
-- 📱 Progressive Web App (PWA)
-
-🌐 Live Demo
-
-«Coming soon.»
-
-👨‍💻 Developer
-
-Abenezer Israel 
-
-Built as a frontend web development project with a focus on creating a realistic, modern school website experience.
-
-📄 License
-
-  This project is available for educational porpouse
-
----
-
-⭐ Learn • Grow • Excel
-
-Building useful things, one project at a time.
+## Things to know
+- Colors: edit `--navy`, `--green`, `--gold` at the top of `css/style.css`.
+- News: the 4 default stories are in the `STATIC` list in `js/main.js`.
+- **Staff news posting (teachers / principals)** was built for the Claude demo page and
+  only works there. On your own host the portal shows the sign-in message and the default
+  news. To make it real, connect `main.js` to a backend (Firebase, Supabase, or your own
+  server) with two roles: teacher (posts wait for approval) and principal (approves, deletes).
+- The Apply Now form is a demo and does not send data anywhere yet.
+- Replace the photos in `images/` with the original high-resolution ones for a sharper site.
